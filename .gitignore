@@ -8,3 +8,7 @@ sbi-logs/
 
 # macOS
 .DS_Store
+
+#
+images/
+ 
