@@ -1,0 +1,10 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# SBI / tensorboard training logs
+sbi-logs/
+
+# macOS
+.DS_Store
