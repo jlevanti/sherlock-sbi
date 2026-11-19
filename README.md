@@ -1,4 +1,4 @@
-# AST 384C Final Project: Catching Dense "Metal-Poor Impostors" with Simulation-Based Inference
+# AST 384C Final Project: Catching Dense "Metal-Poor Impostors" with Simulation-Based "Interrogation"
 
 ## Project Proposal
 
