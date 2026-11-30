@@ -2,6 +2,7 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+nb/project_setup.ipynb
 
 # SBI / tensorboard training logs
 sbi-logs/
@@ -12,4 +13,7 @@ sbi-logs/
 #
 images/
 proposal.tex
- 
+.vscode/
+data/
+training_outs/ 
+project_setup.ipynb
