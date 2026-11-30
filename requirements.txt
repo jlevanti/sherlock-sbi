@@ -1,0 +1,24 @@
+# Sherlock-SBI: tested with Python 3.12
+# pip install -r requirements.txt
+
+# core numerics
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.1.1
+sympy==1.14.0
+
+# simulation-based inference
+torch==2.15.0
+sbi==0.27.0
+tarp==0.1.1
+
+# atomic physics / emission-line simulator
+pyneb==1.1.32
+
+# plotting
+matplotlib==3.11.2
+seaborn==0.13.2
+corner==2.3.0
+
+# running the notebook
+ipykernel==7.4.0
