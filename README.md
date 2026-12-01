@@ -57,10 +57,22 @@ The UV line **O III] λ1666** is not affected by density at these values, so it 
 ## Repository layout
 
 ```
-sherlock/simulate.py        simulator + makes training/test sets  → data/
-sherlock/train.py           trains NPE for Config A and B          → training_outs/
+sherlock/                   Python package
+  simulate.py               simulator + makes training/test sets   → data/
+  train.py                  trains NPE for Config A and B           → training_outs/
 nb/sample_and_plot.ipynb    samples posteriors, validation, figures → images/
 requirements.txt            pinned package versions
+```
+
+The simulator can be imported as a package, which is how the notebook uses it:
+
+```python
+import sys; sys.path.append('..')     # from nb/, point to the repo root
+import sherlock
+
+sherlock.get_lines(tem=15000, logn=6, OH=7.5)   # line fluxes relative to Hβ
+sherlock.get_prior_bounds()                     # prior ranges
+sherlock.O3                                     # PyNeb [O III] atom
 ```
 
 ## Reproduce it

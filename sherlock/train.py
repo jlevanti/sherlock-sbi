@@ -17,7 +17,10 @@ import torch
 from sbi.inference import NPE
 from sbi.utils import BoxUniform
 
-from simulate import get_prior_bounds
+try:
+    from .simulate import get_prior_bounds      # imported as part of the sherlock package
+except ImportError:
+    from simulate import get_prior_bounds       # run as a script: python sherlock/train.py
 
 # ============================================================
 
