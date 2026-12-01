@@ -11,9 +11,9 @@ sbi-logs/
 .DS_Store
 
 #
-images/
+images/*
+!images/.gitkeep
 proposal.tex
 .vscode/
 data/
 training_outs/ 
-project_setup.ipynb
