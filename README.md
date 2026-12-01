@@ -1,6 +1,6 @@
-# Sherlock-SBI: Catching Dense "Metal-Poor Impostors" with Simulation-Based Inference
+# Sherlock-SBI: Catching Dense "Metal-Poor Impostors" with Simulation-Based "Interrogation"
 
-*AST 384C Computational Astrophysics, final project (Jules Levanti)*
+*AST 384C Computational Astrophysics Final Project - Julianna Levanti*
 
 ## The problem
 
