@@ -62,7 +62,7 @@ def main():
 
     posterior_A = maf_npe_A.build_posterior()
     torch.save(posterior_A, os.path.join(out_dir, 'posterior_A.pt'))
-    print(f'\n    saved {out_dir}/posterior_A.pt\n', flush=True)
+    print(f'\nsaved {out_dir}/posterior_A.pt', flush=True)
 
     # ============================================================
     
@@ -81,11 +81,11 @@ def main():
 
     posterior_B = maf_npe_B.build_posterior()
     torch.save(posterior_B, os.path.join(out_dir, 'posterior_B.pt'))
-    print(f'\n    saved {out_dir}/posterior_B.pt\n', flush=True)
+    print(f'\nsaved {out_dir}/posterior_B.pt\n', flush=True)
 
     # ============================================================
 
-    print("done")
+    print("done\n")
 
 # ============================================================
 
