@@ -176,6 +176,11 @@ def main():
     parser.add_argument("--hb-snr", nargs=2, type=float, default=[2, 200], help="the range of Hb snr that sets the noise for all lines")
     args = parser.parse_args()
 
+    N_train = args.n_train
+    N_test = args.n_test
+
+    print("\nsimulate.py -- simulating {} training and {} testing observations\n".format(N_train, N_test))
+
     # ============================================================
 
     temp_idx = 0
@@ -184,7 +189,6 @@ def main():
 
     # ============================================================
 
-    N_train = args.n_train
     np.random.seed(0)
     theta_train = get_theta(seed=0, N=N_train)
     theta_train[:, temp_idx] = phys_only(theta_train[:, temp_idx], theta_train[:, met_idx])
@@ -195,11 +199,10 @@ def main():
     for i in range(N_train):
         x_train[i] = simulate_obs(theta_train[i], HBsnr=HBsnr[i])
         if (i + 1) % 10000 == 0:
-            print(f'  train {i + 1}/{N_train}', flush=True)
+            print(f'  simulated {i + 1}/{N_train} training observations', flush=True)
 
     # ============================================================
 
-    N_test = args.n_test
     np.random.seed(2)
     theta_test = get_theta(seed=2, N=N_test)
     theta_test[:, temp_idx] = phys_only(theta_test[:, temp_idx], theta_test[:, met_idx])
@@ -207,7 +210,7 @@ def main():
     np.random.seed(3)
     HBsnr_test = 10**np.random.uniform(np.log10(HBsnr_lo), np.log10(HBsnr_hi), size=N_test)
     x_test = np.array([simulate_obs(theta_test[i], HBsnr=HBsnr_test[i]) for i in range(N_test)])
-
+    print(f'  simulated {N_test} testing observations', flush=True)
     # ============================================================
 
     param_names = ['Te', 'logn', '12logoh', 'f_O3tot', 'ebv']
@@ -220,7 +223,7 @@ def main():
     np.savez_compressed(os.path.join(output_dir, 'train.npz'), theta=theta_train, x=x_train, HBsnr=HBsnr, seeds=np.array([0, 1]), **meta)
     np.savez_compressed(os.path.join(output_dir, 'test.npz'), theta=theta_test, x=x_test, HBsnr=HBsnr_test, seeds=np.array([2, 3]), **meta)
 
-    print(f'saved {N_train} training and {N_test} test simulations to {output_dir}/')
+    print(f'\nsaved {N_train} training and {N_test} test simulations to {output_dir}/\n')
 
     with warnings.catch_warnings():
         warnings.filterwarnings("ignore")
