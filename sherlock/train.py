@@ -26,7 +26,7 @@ except ImportError:
 
 def main():
 
-    print("\ntrain.py -- training the model and saving posteriors\n")
+    print("\ntrain.py -- training the model and saving posteriors")
 
     # ============================================================
 
@@ -52,7 +52,7 @@ def main():
 
     torch.manual_seed(0) 
 
-    print(f'\ntraining NPE configuration A with {theta_train.shape[0]} simulations and {x_train.shape[1]} emission lines each', flush=True)
+    print(f'\ntraining NPE configuration A with {theta_train.shape[0]} simulations and {x_train.shape[1]} emission lines each...', flush=True)
 
     maf_npe_A = NPE(prior=prior, density_estimator='maf')
     maf_npe_A.append_simulations(
