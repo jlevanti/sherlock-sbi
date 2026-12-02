@@ -57,7 +57,6 @@ The UV line **O III] $\lambda1666$** is not affected by density at these values,
 **Caveats:**
 - The simulator is a single gas zone with one $T_e$ and no temperature fluctuations.
 - Noise is set only by $\mathrm{H}\beta$ S/N.
-- The results depend on the priors.
 
 ## Repository layout
 
