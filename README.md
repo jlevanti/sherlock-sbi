@@ -118,3 +118,9 @@ Options for `simulate.py`: `--n-train`, `--n-test`, `--hb-snr LOW HIGH`.
 - Greenberg et al. 2019 (NPE)
 - Lemos et al. 2023 (TARP)
 - Cardelli, Clayton & Mathis 1989
+
+## Citation
+
+If you use any part of this repository, please cite it:
+
+> Levanti, J. (2026). *Sherlock-SBI*. GitHub. https://github.com/jlevanti/sherlock-sbi
